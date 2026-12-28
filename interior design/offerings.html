@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Offerings – Honexe</title>
+  <meta name="description" content="Our interior offerings." />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="premium.css" />
+  <link rel="stylesheet" href="pages.css" />
+  <link rel="stylesheet" href="loader.css" />
+  <link rel="icon" type="image/jpg" href="images/favicon.jpg" />
+</head>
+<body>
+  <div id="siteLoader" class="site-loader is-active" aria-live="polite" aria-busy="true">
+    <div class="site-loader-inner">
+      <div class="site-loader-ring" aria-hidden="true"></div>
+      <img src="images/logo.png" alt="Honexe Interior Studio" class="site-loader-logo" />
+      <p class="site-loader-text" id="siteLoaderText">Loading…</p>
+    </div>
+  </div>
+  <nav class="navbar navbar-expand-lg navbar-main">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/logo.png" alt="Honexe Interior Studio" class="navbar-logo" />
+        <span>
+          <span class="logo-text">Honexe</span>
+          <span class="logo-tagline">Interior &amp; Exterior</span>
+        </span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-lg-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link nav-link-main" href="index.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link nav-link-main dropdown-toggle" href="design-ideas.html" role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">Design Ideas</a>
+            <div class="dropdown-menu mega-menu p-3">
+              <div class="row g-2">
+                <div class="col-6">
+                <a class="mega-link" href="kitchen.html">Kitchen</a>
+                <a class="mega-link" href="living-room.html">Living Room</a>
+                <a class="mega-link" href="master-bedroom.html">Master Bedroom</a>
+                <a class="mega-link" href="guest-bedroom.html">Guest Bedroom</a>
+                <a class="mega-link" href="kids-room.html">Kids Room</a>
+                </div>
+                <div class="col-6">
+                <a class="mega-link" href="elevation.html">Elevation</a>
+                <a class="mega-link" href="home-theater.html">Home Theater</a>
+                <a class="mega-link" href="pooja-room.html">Pooja Room</a>
+                <a class="mega-link" href="wardrobe.html">Wardrobe</a>
+                <a class="mega-link" href="open-bar-setup.html">Open Bar Setup</a>
+                </div>
+              </div>
+              <div class="mega-footer mt-2 pt-2">
+                <a href="projects.html">View all projects →</a>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item"><a class="nav-link nav-link-main active" href="offerings.html" aria-current="page">Offerings</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-main" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-main" href="visit-us.html">Visit Us</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2 nav-actions">
+          <a href="tel:8143432573" class="icon-btn" aria-label="Call us"><i class="bi bi-telephone"></i></a>
+          <a href="index.html#schedule" class="btn btn-cta">BOOK NOW</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <header class="page-hero page-hero--photo page-hero--offerings">
+    <div class="page-hero-shade" aria-hidden="true"></div>
+    <div class="container">
+      <p class="page-hero-eyebrow">What we offer</p>
+      <h1>Crafted for every corner</h1>
+      <p>Modular kitchens, full-home interiors, renovations and exteriors — designed with warmth and precision.</p>
+    </div>
+  </header>
+
+  <section class="section"><div class="container">
+    <p class="section-desc text-center mx-auto reveal mb-4">Hover or tap a card to flip and see what’s included.</p>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="offer-flip reveal" data-offer-card tabindex="0">
+          <div class="offer-flip-inner">
+            <div class="offer-flip-face offer-flip-front">
+              <div class="service-card-icon"><i class="bi bi-grid-1x2"></i></div>
+              <h3>Modular Interiors</h3>
+              <p class="service-teaser">Kitchen, wardrobe and storage tailored to your space.</p>
+              <span class="offer-flip-hint">Hover to flip <i class="bi bi-arrow-repeat"></i></span>
+            </div>
+            <div class="offer-flip-face offer-flip-back">
+              <h3>Modular Interiors</h3>
+              <p>Precision-built modules for kitchens, wardrobes and storage — measured to your home, finished in premium materials, and installed with clean edge detailing so every unit feels custom without the wait.</p>
+              <ul>
+                <li>Space-efficient layouts</li>
+                <li>Durable hardware &amp; finishes</li>
+                <li>Easy maintenance design</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="offer-flip reveal reveal-delay-1" data-offer-card tabindex="0">
+          <div class="offer-flip-inner">
+            <div class="offer-flip-face offer-flip-front">
+              <div class="service-card-icon"><i class="bi bi-house-heart"></i></div>
+              <h3>Full Home Interiors</h3>
+              <p class="service-teaser">Every nook and corner, end to end.</p>
+              <span class="offer-flip-hint">Hover to flip <i class="bi bi-arrow-repeat"></i></span>
+            </div>
+            <div class="offer-flip-face offer-flip-back">
+              <h3>Full Home Interiors</h3>
+              <p>A complete interior journey — concept, materials, project management and styling — so living, dining, bedrooms and utility zones feel cohesive from the entrance to the last corner.</p>
+              <ul>
+                <li>Unified design language</li>
+                <li>Room-by-room planning</li>
+                <li>Turn-key coordination</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="offer-flip reveal reveal-delay-2" data-offer-card tabindex="0">
+          <div class="offer-flip-inner">
+            <div class="offer-flip-face offer-flip-front">
+              <div class="service-card-icon"><i class="bi bi-cup-hot"></i></div>
+              <h3>Kitchen Design</h3>
+              <p class="service-teaser">Smart modular kitchens for how you cook and live.</p>
+              <span class="offer-flip-hint">Hover to flip <i class="bi bi-arrow-repeat"></i></span>
+            </div>
+            <div class="offer-flip-face offer-flip-back">
+              <h3>Kitchen Design</h3>
+              <p>Work-triangle planning, soft-close storage, thoughtful lighting and appliance zones — kitchens that look elegant and work hard for daily cooking, hosting and clean-up.</p>
+              <ul>
+                <li>L-shape, island &amp; parallel options</li>
+                <li>Smart storage solutions</li>
+                <li>Countertop &amp; finish guidance</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="offer-flip reveal" data-offer-card tabindex="0">
+          <div class="offer-flip-inner">
+            <div class="offer-flip-face offer-flip-front">
+              <div class="service-card-icon"><i class="bi bi-lamp"></i></div>
+              <h3>Bedroom &amp; Living</h3>
+              <p class="service-teaser">Elegant spaces around your lifestyle.</p>
+              <span class="offer-flip-hint">Hover to flip <i class="bi bi-arrow-repeat"></i></span>
+            </div>
+            <div class="offer-flip-face offer-flip-back">
+              <h3>Bedroom &amp; Living</h3>
+              <p>Calm bedrooms and inviting living rooms with layered lighting, soft textures and furniture concepts that balance comfort, storage and a polished Honexe aesthetic.</p>
+              <ul>
+                <li>Mood &amp; material boards</li>
+                <li>Furniture &amp; layout concepts</li>
+                <li>Lighting &amp; accent detailing</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="offer-flip reveal reveal-delay-1" data-offer-card tabindex="0">
+          <div class="offer-flip-inner">
+            <div class="offer-flip-face offer-flip-front">
+              <div class="service-card-icon"><i class="bi bi-tools"></i></div>
+              <h3>Renovations</h3>
+              <p class="service-teaser">A brand new look with expert renovation.</p>
+              <span class="offer-flip-hint">Hover to flip <i class="bi bi-arrow-repeat"></i></span>
+            </div>
+            <div class="offer-flip-face offer-flip-back">
+              <h3>Renovations</h3>
+              <p>Refresh dated spaces with planned civil, finishes and décor updates — sequenced carefully so disruption stays minimal while the home transforms into something you’ll love again.</p>
+              <ul>
+                <li>Assessment &amp; scope clarity</li>
+                <li>Phased site execution</li>
+                <li>Finish upgrades that last</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="offer-flip reveal reveal-delay-2" data-offer-card tabindex="0">
+          <div class="offer-flip-inner">
+            <div class="offer-flip-face offer-flip-front">
+              <div class="service-card-icon"><i class="bi bi-building"></i></div>
+              <h3>Exterior Design</h3>
+              <p class="service-teaser">Thoughtful elevation and outdoor styling.</p>
+              <span class="offer-flip-hint">Hover to flip <i class="bi bi-arrow-repeat"></i></span>
+            </div>
+            <div class="offer-flip-face offer-flip-back">
+              <h3>Exterior Design</h3>
+              <p>Facade composition, material contrast and outdoor character that make a strong first impression — elevations designed to feel modern, warm and timeless for your street presence.</p>
+              <ul>
+                <li>Elevation concepts</li>
+                <li>Material &amp; colour palettes</li>
+                <li>Outdoor styling cues</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="mt-5"><div class="cta-band reveal"><h2>Get similar interiors</h2><p>Talk to a Honexe designer today.</p><button type="button" class="btn btn-cta" data-bs-toggle="modal" data-bs-target="#consultModal">BOOK CONSULTATION</button></div></div>
+  </div></section>
+  <footer class="site-footer" id="privacy">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo.png" alt="Honexe Interior Studio" class="footer-logo" />
+          <span class="logo-text d-block">Honexe Interior Studio</span>
+          <p class="footer-slogan">Interior &amp; Exterior · A Good design for every corner</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/honexe_interior_studio" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://maps.app.goo.gl/MimRw9bnycE5BKgH7?g_st=aw" target="_blank" rel="noopener noreferrer" aria-label="Google Maps"><i class="bi bi-geo-alt-fill"></i></a>
+            <a href="tel:8143432573" aria-label="Call us"><i class="bi bi-telephone-fill"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick links</h4>
+          <nav class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="design-ideas.html">Design Ideas</a>
+            <a href="offerings.html">Offerings</a>
+            <a href="projects.html">Projects</a>
+            <a href="visit-us.html">Visit Us</a>
+            <a href="how-it-works.html">How it works</a>
+            <a href="faqs.html">FAQs</a>
+          </nav>
+        </div>
+        <div class="footer-col">
+          <h4>Visit the studio</h4>
+          <p class="footer-address">
+            <a href="https://maps.app.goo.gl/MimRw9bnycE5BKgH7?g_st=aw" target="_blank" rel="noopener noreferrer">Pillar Center, Four, Gurukrupa Rd, opp. Vijayawada, Kamakoti Nagar, V D Puram, Vijayawada, Andhra Pradesh 520012</a>
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p><a href="tel:8143432573">8143432573</a></p>
+          <p><a href="tel:9032519554">9032519554</a></p>
+          <p><a href="mailto:honexeinteriorstudio@gmail.com">honexeinteriorstudio@gmail.com</a></p>
+          <p><a href="https://www.instagram.com/honexe_interior_studio" target="_blank" rel="noopener noreferrer"><i class="bi bi-instagram"></i> @honexe_interior_studio</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2026 Honexe Interior Studio. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Talk to a designer modal -->
+  <div class="modal fade" id="consultModal" tabindex="-1" aria-labelledby="consultModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content consult-modal">
+        <div class="modal-header border-0 pb-0">
+          <div>
+            <h2 class="modal-title" id="consultModalLabel">Talk to a designer</h2>
+            <p class="consult-sub mb-0">Get similar interiors for your home</p>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body pt-3">
+            <form class="lead-form" id="consultForm" data-lead-form novalidate>
+              <div class="mb-3">
+                <label for="consultName" class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="consultName" name="fullName" placeholder="Enter your name" autocomplete="name" required />
+                <div class="invalid-feedback">Please enter your name.</div>
+              </div>
+              <div class="mb-3">
+                <label for="consultPhone" class="form-label">Phone Number</label>
+                <div class="phone-group" data-phone-group>
+                  <span class="phone-prefix"><span class="flag-in">🇮🇳</span> +91</span>
+                  <input type="tel" class="form-control" id="consultPhone" name="phone" placeholder="10-digit mobile number" maxlength="10" inputmode="numeric" required />
+                </div>
+                <div class="invalid-feedback d-block" data-phone-error style="display:none!important"></div>
+              </div>
+              <div class="mb-3">
+                <label for="consultNeeds" class="form-label">Tell Us Your Design Needs</label>
+                <textarea class="form-control" id="consultNeeds" name="designNeeds" rows="5" placeholder="e.g. Bedroom design, modular kitchen, full home interiors…" required></textarea>
+                <div class="invalid-feedback">Please tell us what you’d like designed.</div>
+              </div>
+              <button type="submit" class="btn btn-cta btn-cta-lg">BOOK CONSULTATION</button>
+            </form>
+          <p class="form-legal mt-3 mb-0">By submitting this form, you agree to the <a href="visit-us.html">privacy policy</a> &amp; terms.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="modal fade" id="leadSuccessModal" tabindex="-1" aria-labelledby="leadSuccessLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content lead-success-modal">
+        <div class="modal-body text-center py-4 px-4">
+          <div class="lead-success-icon" aria-hidden="true"><i class="bi bi-check-circle-fill"></i></div>
+          <h2 class="h4 mt-3 mb-2" id="leadSuccessLabel">Form submitted</h2>
+          <p class="text-muted mb-4">Thank you! Your details have been received. Our team will contact you shortly.</p>
+          <button type="button" class="btn btn-cta" data-bs-dismiss="modal">Done</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a class="whatsapp-float" href="https://wa.me/918143432573?text=Hi%20Honexe%2C%20I%27d%20like%20to%20book%20a%20consultation" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <script>
+    window.HONEXE_LEAD_WA = "919494855188";
+    window.HONEXE_LEAD_ENDPOINT = "http://localhost:3789/api/lead";
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="common.js"></script>
+  <script src="form.js"></script>
+  <script src="consult.js"></script>
+</body>
+</html>
